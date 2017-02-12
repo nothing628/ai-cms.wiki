@@ -3,3 +3,7 @@
 ## Introduction
 
 AI-CMS is 
+
+## Installation
+
+    git clone 
