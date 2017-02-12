@@ -6,4 +6,7 @@ AI-CMS is
 
 ## Installation
 
-    git clone 
+    git clone https://github.com/nothing628/ai-cms.git
+    cd ai-cms
+    composer install
+
