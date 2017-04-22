@@ -16,4 +16,11 @@ AI-CMS is
     npm install
     gulp --production
 
+### Disable https redirect
+Comment line at public/.htaccess
+
+    #RewriteCond %{HTTPS} off
+    #RewriteRule ^(.*)$ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+
+
 default user (admin@admin.com:admin)
