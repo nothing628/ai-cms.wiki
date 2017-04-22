@@ -2,13 +2,16 @@
 
 ## Introduction
 
-AI-CMS is 
+AI-CMS is manga cms ...
 
 ## Installation
 
     git clone https://github.com/nothing628/ai-cms.git
     cd ai-cms
     composer install
+    cp .env.example .env
+    (edit .env file to configure database)
+    php artisan key:generate
     php artisan migrate --seed
 
 ### Install asset (Js, Css, etc)
